@@ -38,7 +38,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@fluxus/protocol": "file:../fluxus-protocol",
+    "@fluxus/protocol": "github:liuzg50505/fluxus-protocol",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
